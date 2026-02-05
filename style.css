@@ -1,0 +1,85 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+#mainImage {
+    width: 700px;  
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+
+h1 {
+    color: #ff4d6d;
+}
+
+#buttons {
+    margin-top: 20px;
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background-color: #cccccc;
+}
+
+#yayGallery.hidden {
+    display: none;
+}
+
+
+#yayGallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+#yayGallery img {
+    width: 250px;     /* control size here */
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+#question {
+    font-size: 36px;
+}
+
+.yayText {
+    font-size: 48px;
+}
+
+#mainVideo {
+    width: 500px;   /* BIGGER */
+    max-width: 90%; /* prevents overflow on phones */
+    border-radius: 25px;
+    margin-bottom: 25px;
+}
+
